@@ -1,0 +1,10 @@
+{
+  "name": "tau-crystal-cloud",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": { "express": "^4.19.2", "jsonwebtoken": "^9.0.2" }
+}
